@@ -1,5 +1,15 @@
-Welcome to the Apna College C++ Course wiki! <br>
-All the notes you needed.
+# Welcome to the Apna College C++ Course wiki!  
+You can always browse notes from section right to this, but still I have complied all the links right here.
+
+## Notes Link
+
+| Lecture | Links |
+| -- | -- |
+| 10. Character Arrays | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/10.-Character-Arrays) |
+| 11. Pointers | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/11.-Pointers) |
+| 12. Stacks vs Heaps | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/12.--Stacks-Vs-Heaps) |
+| 13.1 Strings | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/13.-Strings) |
+| 13.2 Strings Questions | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/13.2-Strings-Questions) |
 
 # Apna College - C++ Course
 Complete C++ Course from Beginnner to Advanced and Placement Level
