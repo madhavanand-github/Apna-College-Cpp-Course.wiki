@@ -8,8 +8,7 @@ You can always browse notes from section right to this, but still I have complie
 | 10. Character Arrays | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/10.-Character-Arrays) |
 | 11. Pointers | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/11.-Pointers) |
 | 12. Stacks vs Heaps | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/12.--Stacks-Vs-Heaps) |
-| 13.1 Strings | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/13.-Strings) |
-| 13.2 Strings Questions | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/13.2-Strings-Questions) |
+| 13 Strings | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/13.-Strings) |
 
 # Apna College - C++ Course
 Complete C++ Course from Beginnner to Advanced and Placement Level
