@@ -9,6 +9,7 @@ You can always browse notes from section right to this, but still I have complie
 | 11. Pointers | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/11.-Pointers) |
 | 12. Stacks vs Heaps | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/12.--Stacks-Vs-Heaps) |
 | 13. Strings | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/13.-Strings) |
+| 14. Bit Manipulation | [Click Here](https://github.com/madhavanand-github/Apna-College-Cpp-Course/wiki/14.-Bit-Manipulation) |
 
 # Apna College - C++ Course
 Complete C++ Course from Beginner to Advanced and Placement Level
